@@ -1,0 +1,1 @@
+![MODELO ENTIDAD RELACIÓN](https://i.postimg.cc/MHg5H61g/BELLEZA-YAL-1.png)
