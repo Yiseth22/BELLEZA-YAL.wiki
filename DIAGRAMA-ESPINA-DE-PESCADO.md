@@ -1,0 +1,1 @@
+![DIAGRAMA ESPINA DE PESCADO](https://i.postimg.cc/G2yHrbh4/BELLEZA-YAL.png)
